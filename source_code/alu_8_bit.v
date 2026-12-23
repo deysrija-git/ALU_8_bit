@@ -49,12 +49,12 @@ case(opcode)
 4'b0101:alu_result=a>>b;     //right shift
 4'b0110:alu_result={a[6:0], a[7]}; //rotate left by 1 unit
 4'b0111:alu_result={a[0],a[7:1]}; //rotate right by 1 unit
-4'b1000:alu_result=a&b;     //logical and
-4'b1001:alu_result=a|b;     //logical or
-4'b1010:alu_result=a^b;     //logical xor
-4'b1011:alu_result=~(a|b);  //logical nor
-4'b1100:alu_result=~(a&b);  //logical nand
-4'b1101:alu_result=~(a^b);  //logical xnor
+4'b1000:alu_result=a&b;     //bitwise and
+4'b1001:alu_result=a|b;     //bitwise or
+4'b1010:alu_result=a^b;     //bitwise xor
+4'b1011:alu_result=~(a|b);  //bitwise nor
+4'b1100:alu_result=~(a&b);  //bitwise nand
+4'b1101:alu_result=~(a^b);  //bitwise xnor
 4'b1110:begin
       if(a>b)             //Greater comparision          
        alu_result=1'b1;
